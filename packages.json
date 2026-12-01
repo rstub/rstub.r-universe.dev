@@ -1,11 +1,11 @@
 [
   {
     "package": "swephR",
-    "url": "https://github.com/rstub/swephR"
+    "url": "https://codeberg.org/rstub/swephR"
   },
   {
     "package": "swephRdata",
-    "url": "https://github.com/rstub/swephRdata"
+    "url": "https://codeberg.org/rstub/swephRdata"
   },
   {
     "package": "dqrng",
