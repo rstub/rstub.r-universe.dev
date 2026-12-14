@@ -19,5 +19,9 @@
   {
     "package": "RcppArrayFire",
     "url": "https://github.com/daqana/rcpparrayfire"
+  },
+  {
+    "package": "ziggushiro",
+    "url": "https://codeberg.org/rstub/ziggushiro"
   }
 ]
