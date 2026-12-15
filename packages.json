@@ -9,10 +9,6 @@
     "type" : "data"
   },
   {
-    "package": "dqrng",
-    "url": "https://github.com/daqana/dqrng"
-  },
-  {
     "package": "RcppArrayFire",
     "url": "https://github.com/daqana/rcpparrayfire"
   },
